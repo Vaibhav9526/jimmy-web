@@ -1,12 +1,11 @@
 import { Pause, Play } from "lucide-react";
-import { Shell } from "@/components/Shell";
 import { routines } from "@/lib/data";
 
 export const metadata = { title: "Routines · Jimmy" };
 
 export default function Routines() {
   return (
-    <Shell active="/app/routines">
+    <>
       <div className="flex-1 overflow-y-auto px-6 py-8">
         <div className="mx-auto max-w-3xl">
           <h1 className="text-heading2 font-medium tracking-tight">Routines</h1>
@@ -46,6 +45,6 @@ export default function Routines() {
           </ul>
         </div>
       </div>
-    </Shell>
+    </>
   );
 }

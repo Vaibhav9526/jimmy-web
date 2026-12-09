@@ -62,6 +62,19 @@ export default function SignIn() {
           </Link>
         </form>
 
+        <div className="mt-6 border-t border-border pt-5 text-center">
+          <Link
+            href="/app"
+            className="inline-flex h-10 items-center justify-center rounded-lg border border-input px-4 text-body font-medium transition hover:bg-accent"
+          >
+            Skip sign-in
+          </Link>
+          <p className="mt-2 text-caption text-faint-foreground">
+            Hackathon demo only: this lets reviewers try the app without an account. The full Jimmy
+            requires sign-in.
+          </p>
+        </div>
+
         <p className="mt-8 text-center text-caption text-faint-foreground">
           Powered by Google Gemini · English and हिन्दी
         </p>

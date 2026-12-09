@@ -1,4 +1,3 @@
-import { Shell } from "@/components/Shell";
 
 export const metadata = { title: "Settings · Jimmy" };
 
@@ -20,7 +19,7 @@ function Field({ id, label, placeholder, type = "text" }: { id: string; label: s
 
 export default function Settings() {
   return (
-    <Shell active="/app/settings">
+    <>
       <div className="flex-1 overflow-y-auto px-6 py-8">
         <div className="mx-auto max-w-2xl">
           <h1 className="text-heading2 font-medium tracking-tight">Settings</h1>
@@ -67,6 +66,6 @@ export default function Settings() {
           </section>
         </div>
       </div>
-    </Shell>
+    </>
   );
 }

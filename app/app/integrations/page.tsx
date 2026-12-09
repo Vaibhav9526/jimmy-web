@@ -1,11 +1,10 @@
-import { Shell } from "@/components/Shell";
 import { connectors } from "@/lib/data";
 
 export const metadata = { title: "Integrations · Jimmy" };
 
 export default function Integrations() {
   return (
-    <Shell active="/app/integrations">
+    <>
       <div className="flex-1 overflow-y-auto px-6 py-8">
         <div className="mx-auto max-w-3xl">
           <h1 className="text-heading2 font-medium tracking-tight">Integrations</h1>
@@ -38,6 +37,6 @@ export default function Integrations() {
           </ul>
         </div>
       </div>
-    </Shell>
+    </>
   );
 }

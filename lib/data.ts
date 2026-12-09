@@ -1,15 +1,4 @@
-/** Sample content. Nothing here is connected to a backend. */
-export const botColors = ["#3EC5A8", "#F5A03C", "#6A6BF5", "#9B5CF6", "#3B82F6", "#F2622A", "#D9508A"] as const;
-
-export type Bot = { id: string; name: string; role: string; color: (typeof botColors)[number]; working?: boolean };
-
-export const bots: Bot[] = [
-  { id: "research", name: "Research Analyst", role: "Finds and checks sources", color: "#3EC5A8", working: true },
-  { id: "inbox", name: "Inbox Manager", role: "Triages mail and drafts replies", color: "#F5A03C" },
-  { id: "planner", name: "Trip Planner", role: "Plans and books travel", color: "#6A6BF5" },
-  { id: "reviewer", name: "Fact Checker", role: "Verifies claims", color: "#D9508A" },
-];
-
+/** Sample content for the Routines and Integrations screens. Nothing here is connected to a backend. */
 export const routines = [
   { name: "Morning news brief", schedule: "Every day at 8:00", bot: "Research Analyst", status: "Active", last: "Ran today, 8:00" },
   { name: "Inbox triage", schedule: "Weekdays at 9:30", bot: "Inbox Manager", status: "Active", last: "Ran today, 9:30" },
