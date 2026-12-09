@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 
 export const runtime = "nodejs";
 
-const MODEL = process.env.GEMINI_MODEL ?? "gemini-4-hydrogen";
+const MODEL = process.env.GEMINI_MODEL ?? "gemini-3.5-flash";
 const MAX_MESSAGES = 40;
 const MAX_TEXT = 4000;
 

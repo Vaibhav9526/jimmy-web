@@ -34,7 +34,7 @@ Put a Gemini key in `.env.local` (copy `.env.example`; get a key at https://aist
 
 ```bash
 GEMINI_API_KEY=your-key
-# GEMINI_MODEL=gemini-4-hydrogen   # optional
+# GEMINI_MODEL=gemini-3.5-flash   # optional
 ```
 
 ```bash
